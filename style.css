@@ -1,0 +1,14 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.titulo {
+  color: darkblue;
+  text-align: center;
+}
+
+#descricao {
+  color: gray;
+  font-size: 18%px;
+}
